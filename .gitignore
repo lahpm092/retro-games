@@ -1,0 +1,9 @@
+build/
+*.dylib
+*.so
+*.o
+__pycache__/
+*.pyc
+.venv
+.DS_Store
+snes/kito/tools/run
